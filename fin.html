@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fin</title>
+    <link rel="shortcut icon" href="logo.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dos">
+
+    <h1>Cuestionario-Emi</h1>
+
+    <fieldset>
+        <legend><span class="color">Resultado</span></legend>
+        <p id="resultado">...</p>
+
+        <script>
+            const puntos = localStorage.getItem("total") ?? 0;
+            const totalPreguntas = localStorage.getItem("totalPreguntas");
+
+            const textoResultado = document.getElementById("resultado");
+            if (totalPreguntas) {
+                textoResultado.textContent = `Tu puntaje fue: ${puntos} de ${totalPreguntas}`;
+            } else {
+                textoResultado.textContent = `Tu puntaje fue: ${puntos}`;
+            }
+        </script>
+    </fieldset>
+
+    <p>¡Gracias por participar en el cuestionario!</p>
+    <br>
+    <h2>Apreta aqui para volver a jugar</h2>
+    <img src="piripipi.gif" alt="gifemi">
+    <br><br><br><br>
+    <button>
+        <a href="index.html">Volver</a>
+    </button>
+
+</body>
+
+</html>
