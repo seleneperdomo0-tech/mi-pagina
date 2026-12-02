@@ -1,0 +1,88 @@
+button,
+#btnEnviar {
+    background-color: rgb(211, 100, 176);
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+}
+
+button:hover, #btnEnviar:hover {
+    background-color: #e6099c;
+}
+
+button a {
+    color: #ffffff;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+}
+
+fieldset {
+    border: 2px solid #570156;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: rgba(18, 4, 24, 0.8);
+}
+
+legend {
+    color: #38bdf8;
+}
+
+.tres,
+.tres label,
+.dos {
+    color: #ffdcf3;
+}
+
+.uno {
+    text-align: center;
+    background-image: url(pipi.jpg);
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.dos {
+    text-align: center;
+    background-color: black;
+}
+
+.tres {
+    background-color: rgb(255, 194, 243);
+    font-family: fantasy;
+    background-image: url(images.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-style: 20px dashed black;
+}
+
+.color,
+.msj {
+    color: #ffffff;
+    background-color: rgba(18, 4, 24, 0.8);
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+    border-radius: 20px;
+}
+
+a {
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    color: #ffffff;
+}
+
+section {
+    text-align: center;
+}
+
+h1{
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
